@@ -1,0 +1,18 @@
+.dashboard {
+  padding: 30px;
+}
+
+.dashboard-title {
+  text-align: center;
+  font-size: 28px;
+  color: #004080;
+  margin-bottom: 20px;
+}
+
+.vitals-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 40px;
+}

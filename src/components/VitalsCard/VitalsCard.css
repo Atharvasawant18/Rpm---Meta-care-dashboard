@@ -1,0 +1,31 @@
+.vitals-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.08);
+  width: 200px;
+  margin: 10px;
+  transition: transform 0.2s;
+}
+
+.vitals-card:hover {
+  transform: translateY(-4px);
+}
+
+.vitals-card h4 {
+  margin: 0;
+  font-size: 18px;
+  color: #444;
+}
+
+.vitals-value {
+  font-size: 28px;
+  font-weight: bold;
+  color: #222;
+}
+
+.vitals-value span {
+  font-size: 14px;
+  color: #777;
+  margin-left: 4px;
+}
